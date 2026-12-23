@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="14dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_task_card">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <CheckBox
+            android:id="@+id/chkTask"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sample task"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#292333"
+            android:buttonTint="#9958D5"
+            android:padding="2dp" />
+
+        <TextView
+            android:id="@+id/txtTaskDateTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="34dp"
+            android:paddingTop="3dp"
+            android:text="Reminder date and time"
+            android:textSize="12sp"
+            android:textColor="#766783" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="Delete"
+        android:textAllCaps="false"
+        android:textSize="12sp"
+        android:textColor="#B3261E"
+        android:backgroundTint="#FCE8E6"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp" />
+
+</LinearLayout>
